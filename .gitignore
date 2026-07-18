@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+backend/data.sqlite
+backend/data.sqlite-*
+backend/uploads/videos/*
+!backend/uploads/videos/.gitkeep

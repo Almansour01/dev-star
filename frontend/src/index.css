@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  font-family: "Work Sans", sans-serif;
+  background-color: #F6F3EC;
+  color: #14231F;
+}
+
+h1, h2, h3, .font-display {
+  font-family: "Fraunces", serif;
+}
+
+/* Motif signature : ligne de chemin en pointillés, clin d'œil au parcours d'apprentissage */
+.path-divider {
+  height: 3px;
+  background-image: repeating-linear-gradient(
+    90deg,
+    #D8A93E 0px,
+    #D8A93E 10px,
+    transparent 10px,
+    transparent 20px
+  );
+}
+
+/* Motif géométrique inspiré des tissus bogolan, utilisé avec parcimonie */
+.bogolan-pattern {
+  background-color: #14231F;
+  background-image:
+    linear-gradient(45deg, #1c2f28 25%, transparent 25%),
+    linear-gradient(-45deg, #1c2f28 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #1c2f28 75%),
+    linear-gradient(-45deg, transparent 75%, #1c2f28 75%);
+  background-size: 24px 24px;
+  background-position: 0 0, 0 12px, 12px -12px, -12px 0px;
+}
+
+.focus-ring:focus-visible {
+  outline: 2px solid #D8A93E;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
